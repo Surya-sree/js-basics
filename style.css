@@ -1,0 +1,16 @@
+h1{
+    text-align: center;
+    color: brown;
+}
+
+nav ul{
+    display: flex;
+    gap: 30px;
+}
+nav ul li{
+    overflow: hidden;
+}
+ a:hover{
+    background-color: rgb(212, 181, 165);
+    padding:10px;
+}
